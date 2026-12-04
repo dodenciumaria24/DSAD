@@ -18,3 +18,11 @@ cv.name='CV'
 cv.to_csv('data_out/Cerinta1.csv')
 
 # CERINTA 2
+df=pd.merge(df_calitateAerTari, df_coduriTari, on='CountryId')
+df=df.groupby(['Continent'])[indicatori]
+cv_continente=df.std()/df.mean()
+df=pd.DataFrame({
+'Indicator': cv_continente.idxmax(axis=1),
+'CV': cv_continente.max(axis=1)
+})
+df.to_csv('data_out/Cerinta2.csv')
