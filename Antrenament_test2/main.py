@@ -26,3 +26,17 @@ df=pd.DataFrame({
 'CV': cv_continente.max(axis=1)
 })
 df.to_csv('data_out/Cerinta2.csv')
+
+# CERINTA 3 - PCA
+lista_val_numerice=['Air_quality_Carbon_Monoxide','Air_quality_Ozone','Air_quality_Nitrogen_dioxide','Air_quality_Sulphur_dioxide','Air_quality_PM2.5','Air_quality_PM10']
+df=df_calitateAerTari.loc[:, lista_val_numerice]
+# standardizare date
+scaler=StandardScaler()
+df=scaler.fit_transform(df)
+# aplicare pca si afisare variante
+pca=PCA()
+pca.fit(df)
+variante=pca.explained_variance_
+print("\nVariantele componentelor principale:\n", variante)
+
+
