@@ -39,4 +39,10 @@ pca.fit(df)
 variante=pca.explained_variance_
 print("\nVariantele componentelor principale:\n", variante)
 
+# CERINTA 4
+scoruri=pca.transform(df).round(3)
+col_pca=['C1','C2','C3','C4','C5', 'C6']
+etichete_tari=df_calitateAerTari['CountryId']
+df_scoruri=pd.DataFrame(data=scoruri,index=etichete_tari,columns=col_pca)
+df_scoruri.to_csv('data_out/scoruri.csv')
 
