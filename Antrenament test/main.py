@@ -40,7 +40,7 @@ df=df_miscareNaturala.loc[:, lista_val_numerice]
 # Standardizare date
 scaler=StandardScaler()
 df=scaler.fit_transform(df)
-# Aplicare PCA si afisare variante (B.1)
+# Aplicare PCA si afisare variante
 pca=PCA()
 pca.fit(df)
 variante=pca.explained_variance_

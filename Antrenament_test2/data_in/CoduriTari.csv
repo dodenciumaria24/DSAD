@@ -1,0 +1,23 @@
+CountryId,Country,Continent
+ROU,Romania,Europe
+DEU,Germany,Europe
+FRA,France,Europe
+ITA,Italy,Europe
+BGR,Bulgaria,Europe
+POL,Poland,Europe
+IND,India,Asia
+CHN,China,Asia
+JPN,Japan,Asia
+KOR,South Korea,Asia
+IDN,Indonesia,Asia
+NGA,Nigeria,Africa
+EGY,Egypt,Africa
+ZAF,South Africa,Africa
+KEN,Kenya,Africa
+USA,United States,North America
+CAN,Canada,North America
+MEX,Mexico,North America
+BRA,Brazil,South America
+ARG,Argentina,South America
+AUS,Australia,Oceania
+NZL,New Zealand,Oceania

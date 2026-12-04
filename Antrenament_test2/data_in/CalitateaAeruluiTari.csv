@@ -1,0 +1,23 @@
+CountryId,Country,Air_quality_Carbon_Monoxide,Air_quality_Ozone,Air_quality_Nitrogen_dioxide,Air_quality_Sulphur_dioxide,Air_quality_PM2.5,Air_quality_PM10
+ROU,Romania,245.3,52.1,14.2,6.8,13.5,22.4
+DEU,Germany,210.5,58.4,16.5,4.2,10.2,16.8
+FRA,France,205.1,61.2,13.8,3.5,9.8,15.9
+ITA,Italy,230.8,64.5,18.1,5.1,14.1,23.2
+BGR,Bulgaria,260.4,54.0,15.6,9.4,16.8,28.5
+POL,Poland,275.2,51.8,17.9,11.2,18.4,30.1
+IND,India,680.5,72.3,28.4,22.6,58.2,112.4
+CHN,China,620.1,68.9,31.2,19.8,46.5,89.3
+JPN,Japan,240.6,65.4,19.5,6.1,11.4,19.2
+KOR,South Korea,295.4,63.1,24.8,8.7,19.6,34.5
+IDN,Indonesia,450.2,48.6,16.2,12.4,29.8,52.1
+NGA,Nigeria,590.8,55.2,14.9,10.5,48.6,98.7
+EGY,Egypt,480.3,69.8,26.5,18.9,42.1,85.4
+ZAF,South Africa,340.7,57.3,18.7,15.2,24.3,46.8
+KEN,Kenya,310.4,49.5,11.3,6.4,18.9,35.2
+USA,United States,225.8,62.7,15.4,4.8,8.9,15.4
+CAN,Canada,195.2,54.6,11.2,3.9,7.1,12.8
+MEX,Mexico,380.6,66.8,22.1,13.7,21.5,41.2
+BRA,Brazil,350.9,51.4,13.6,5.8,14.8,26.9
+ARG,Argentina,265.4,47.9,12.8,4.9,12.3,22.1
+AUS,Australia,180.5,46.2,9.4,3.1,6.5,11.9
+NZL,New Zealand,165.8,44.8,7.8,2.4,5.8,10.2
