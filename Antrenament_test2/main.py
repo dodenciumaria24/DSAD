@@ -58,3 +58,11 @@ plt.title('Graficul scorurilor în primele două axe principale.')
 plt.xlabel('C1')
 plt.ylabel('C2')
 plt.show()
+
+# ordonez lista de variabile discriminante descrescator
+# 0.9, 0.8, 0.75, 0.5, 0.3, 0.2, 0.05
+# puterea totala de discriminare=suma var=3.5
+val_proprii=np.array([0.9, 0.8, 0.75, 0.5, 0.3, 0.2, 0.05])
+procent_cumulat=np.cumsum(val_proprii)/np.sum(val_proprii)
+nr_min=np.argmax(procent_cumulat>0.90)+1
+print('Nr minim de variabile discriminante este: ', nr_min)
