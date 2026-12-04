@@ -46,3 +46,15 @@ etichete_tari=df_calitateAerTari['CountryId']
 df_scoruri=pd.DataFrame(data=scoruri,index=etichete_tari,columns=col_pca)
 df_scoruri.to_csv('data_out/scoruri.csv')
 
+# CERINTA 5
+plt.figure(figsize=(10,10))
+plt.scatter(df_scoruri['C1'], df_scoruri['C2'], color='blue')
+for i in range(len(df_scoruri)):
+    plt.text(df_scoruri['C1'].iloc[i], df_scoruri['C2'].iloc[i], df_scoruri.index[i])
+
+plt.axhline(y=0, color='black')
+plt.axvline(x=0, color='black')
+plt.title('Graficul scorurilor în primele două axe principale.')
+plt.xlabel('C1')
+plt.ylabel('C2')
+plt.show()
